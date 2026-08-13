@@ -1,0 +1,4 @@
+UserId,UserPrincipalName,DisplayName,Mail,UserType,SkillId,SkillDisplayName,Proficiency,Categories,CreatedDateTime,LastModifiedDateTime
+11111111-1111-1111-1111-111111111111,alex.wilber@contoso.com,Alex Wilber,alex.wilber@contoso.com,Member,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Cloud Computing,advancedProfessional,Professional,2026-01-15T09:00:00Z,2026-01-15T09:00:00Z
+11111111-1111-1111-1111-111111111111,alex.wilber@contoso.com,Alex Wilber,alex.wilber@contoso.com,Member,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,Solution Architecture,expert,Professional,2026-01-15T09:05:00Z,2026-01-15T09:05:00Z
+22222222-2222-2222-2222-222222222222,adele.vance@contoso.com,Adele Vance,adele.vance@contoso.com,Member,cccccccc-cccc-cccc-cccc-cccccccccccc,Azure AI Foundry,generalProfessional,Professional,2026-01-16T10:00:00Z,2026-01-16T10:00:00Z

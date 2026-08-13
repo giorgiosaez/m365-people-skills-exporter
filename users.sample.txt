@@ -1,0 +1,3 @@
+# Add one email address, user principal name, or user object ID per line.
+alex.wilber@contoso.com
+adele.vance@contoso.com
