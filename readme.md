@@ -5,9 +5,10 @@ Exports confirmed Microsoft 365 People Skills to CSV and JSON.
 ## Quick start for Windows
 
 1. Install [Python 3](https://www.python.org/downloads/) and [Azure CLI](https://aka.ms/installazurecliwindows).
-2. Double-click `run-export.cmd`.
-3. Sign in with your Microsoft 365 work account if prompted.
-4. Open `people-skills.csv` when the export completes.
+2. Optionally copy `users.sample.txt` to `users.txt` and add the users you want to export.
+3. Double-click `run-export.cmd`.
+4. Sign in with your Microsoft 365 work account if prompted.
+5. Open `people-skills.csv` when the export completes.
 
 The first run creates a private Python environment and installs the required components. Later runs reuse that setup.
 
@@ -15,7 +16,7 @@ Each run replaces `people-skills.csv` and `people-skills.json` with the latest r
 
 Your account needs delegated Microsoft Graph `User.Read.All` permission. If your organization requires administrator consent, ask your Microsoft 365 administrator to approve it.
 
-By default, the launcher exports confirmed skills for all member users. Guest users and users without confirmed skills are omitted.
+When `users.txt` exists, double-clicking the launcher exports only users in that file. Otherwise, it exports all member users. Guest users and users without confirmed skills are omitted.
 
 ## Export selected users
 

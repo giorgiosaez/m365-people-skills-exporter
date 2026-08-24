@@ -42,8 +42,19 @@ if errorlevel 1 (
     if errorlevel 1 goto :failed
 )
 
-echo Exporting confirmed People Skills...
-".venv\Scripts\python.exe" ".\scripts\export_m365_people_skills.py" --auth-method azure-cli --output-csv ".\people-skills.csv" --output-json ".\people-skills.json" --max-users 0 --user-page-size 999 --skip-empty-skill-users --user-filter "userType eq 'Member'" %*
+set "USER_ARGUMENTS=%*"
+if "%~1"=="" (
+    if exist ".\users.txt" (
+        echo Exporting confirmed People Skills for users in users.txt...
+        set "USER_ARGUMENTS=--users-file .\users.txt"
+    ) else (
+        echo Exporting confirmed People Skills for all member users...
+    )
+) else (
+    echo Exporting confirmed People Skills with the supplied options...
+)
+
+".venv\Scripts\python.exe" ".\scripts\export_m365_people_skills.py" --auth-method azure-cli --output-csv ".\people-skills.csv" --output-json ".\people-skills.json" --max-users 0 --user-page-size 999 --skip-empty-skill-users --user-filter "userType eq 'Member'" %USER_ARGUMENTS%
 if errorlevel 1 goto :failed
 
 echo.

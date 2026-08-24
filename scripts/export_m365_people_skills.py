@@ -504,6 +504,12 @@ def export_skill_rows(
                     batch_rows.append(empty_skill_row(user))
                 continue
 
+            print(
+                f"Found {len(skills)} confirmed skills for "
+                f"{user.get('displayName') or user.get('userPrincipalName')} "
+                f"({user.get('userPrincipalName')})."
+            )
+
             for skill in skills:
                 batch_rows.append(skill_row(user, skill))
                 users_with_skills.add(user.get("id"))
