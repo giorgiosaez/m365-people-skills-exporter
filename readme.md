@@ -53,8 +53,8 @@ For People Skills export, the workable pattern is:
 - Listing users supports paging. Default page size is 100 and max page size is 999.
 - If an individual skills request fails, the launcher reports that user and continues. Failed users are not included in the output.
 - A direct Graph flag for "opted into People Skills" is not documented here. In practice, export jobs should either:
-	- scope the user set with a filter you control, or
-	- enumerate candidate users and keep only those with returned skills.
+  - scope the user set with a filter you control, or
+  - enumerate candidate users and keep only those with returned skills.
 
 ## Advanced usage
 
